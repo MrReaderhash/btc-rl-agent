@@ -4,10 +4,10 @@
   "entry_price": 59749.9,
   "stop_loss": 61249.9,
   "target": 55249.9,
-  "trailing_sl": 61249.9,
-  "hold_count": 0,
+  "trailing_sl": 60602.6,
+  "hold_count": 1,
   "cooldown": 0,
-  "total_trades": 1,
+  "total_trades": 0,
   "winning_trades": 31,
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-03"
 }
