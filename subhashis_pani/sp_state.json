@@ -1,13 +1,13 @@
 {
   "balance": 8973.562140982342,
-  "position": 0,
-  "entry_price": 0.0,
-  "stop_loss": 0.0,
-  "target": 0.0,
-  "trailing_sl": 0.0,
+  "position": -1,
+  "entry_price": 46847.7,
+  "stop_loss": 47416.2,
+  "target": 45142.2,
+  "trailing_sl": 47416.2,
   "hold_count": 0,
   "cooldown": 0,
-  "total_trades": 0,
+  "total_trades": 1,
   "winning_trades": 32,
   "last_date": "2026-12-23"
 }
